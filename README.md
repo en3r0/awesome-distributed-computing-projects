@@ -58,6 +58,7 @@ A curated list of amazingly awesome open source distributed resources. There are
 * [coinmarketcap](https://coinmarketcap.com/): Many others can be found here
 * [Ethereum](https://www.ethereum.org/): non-mining node only sends ledger information.
 * [Litecoin](https://litecoin.org): Mining node searches for currency.
+* [Nano](https://docs.nano.org/running-a-node/overview/): Non-mining node relays and votes on transactions; no mining, no fees.
 
 ***Deploy***
 - [lg/murder](https://github.com/lg/murder): Large scale server deploys using BitTorrent and the BitTornado library (NOTE: project no longer maintained)
